@@ -5,11 +5,11 @@ export default function Landing() {
       <p className="max-w-sm text-slate-600">
         Where local connections flourish.
       </p>
-      <a
-        href="/login"
+      
+        href="/dashboard"
         className="mt-4 rounded-md bg-twyne-blue px-6 py-3 font-medium text-white"
       >
-        Sign in
+        Enter
       </a>
     </main>
   );
