@@ -14,7 +14,7 @@ const nextSession = {
   date: "Thursday, July 24",
   startTime: "7:00 PM",
   prompt: "What's a small thing that made you smile this week?",
-  zoomUrl: "#",
+  zoomUrl: "https://us06web.zoom.us/j/7335101910",
 };
 
 export default function Dashboard() {
